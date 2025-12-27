@@ -61,3 +61,5 @@ fun SliderScreen() { // Renamed for clarity
         }
     }
 }
+
+

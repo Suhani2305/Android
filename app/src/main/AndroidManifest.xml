@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -11,6 +16,43 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Exam">
+        <activity
+            android:name=".DarkLightMode"
+            android:exported="false" />
+        <activity
+            android:name=".CA2"
+            android:exported="false"
+            android:label="@string/title_activity_ca2" />
+        <activity
+            android:name=".unit4Revision"
+            android:exported="false" />
+        <activity
+            android:name=".Revision"
+            android:exported="false" />
+        <activity
+            android:name=".InternetApi"
+            android:exported="false" />
+        <activity
+            android:name=".designtheme"
+            android:exported="false" />
+        <activity
+            android:name=".IntentButtonScreen"
+            android:exported="false" />
+        <activity
+            android:name=".SecondActivity"
+            android:exported="false" />
+        <activity
+            android:name=".intent"
+            android:exported="false" />
+        <activity
+            android:name=".ClassActivity"
+            android:exported="false" />
+        <activity
+            android:name=".scaffold"
+            android:exported="false" />
+        <activity
+            android:name=".AppNavigation"
+            android:exported="false" />
         <activity
             android:name=".slider"
             android:exported="false" />
